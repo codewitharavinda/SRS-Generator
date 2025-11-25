@@ -1,0 +1,125 @@
+SOFTWARE REQUIREMENTS SPECIFICATION (SRS)
+{{SYSTEM_TITLE}}
+
+═══════════════════════════════════════════════════════════════
+
+CHAPTER 1: INTRODUCTION
+
+1.1 System Title
+{{SYSTEM_TITLE}}
+
+1.2 Background & Purpose
+The {{SYSTEM_TITLE}} is designed to streamline and automate the management of student information, making it easier for administrators to handle student records efficiently. Traditional manual record-keeping is time-consuming and prone to errors. This system provides a digital solution that ensures data accuracy, quick access to information, and improved administrative efficiency.
+
+1.3 Objectives
+• To provide a centralized platform for managing student information
+• To automate student record management processes
+• To reduce manual errors and improve data accuracy
+• To enable quick search and retrieval of student information
+• To generate comprehensive reports efficiently
+• To ensure data security and user authentication
+
+1.4 Scope
+The system includes:
+• User authentication and authorization
+• Student record management (add, update, delete, view)
+• Search and filter functionality
+• Report generation
+• Data validation
+
+The system does not include:
+• Fee management or payment processing
+• Course scheduling or timetable management
+• Email or SMS notification system
+• Mobile application version
+
+═══════════════════════════════════════════════════════════════
+
+CHAPTER 2: SYSTEM OVERVIEW
+
+2.1 Users & Stakeholders
+• Administrator: Manages all student records, performs CRUD operations
+• Data Entry Operator: Adds and updates student information
+• Viewer: Views student records (read-only access)
+
+2.2 System Functions
+• User Login/Logout: Secure authentication system
+• Add Student: Create new student records with validation
+• Update Student: Modify existing student information
+• Delete Student: Remove student records with confirmation
+• Search Student: Find students by ID, name, or other criteria
+• View All Students: Display complete student database
+• Generate Reports: Create formatted reports of student data
+• Data Validation: Ensure data integrity before saving
+
+═══════════════════════════════════════════════════════════════
+
+CHAPTER 3: FUNCTIONAL REQUIREMENTS
+
+{{FUNCTIONAL_REQUIREMENTS}}
+
+═══════════════════════════════════════════════════════════════
+
+CHAPTER 4: NON-FUNCTIONAL REQUIREMENTS
+
+{{NON_FUNCTIONAL_REQUIREMENTS}}
+
+═══════════════════════════════════════════════════════════════
+
+CHAPTER 5: SYSTEM DIAGRAMS
+
+5.1 Context Diagram (Level 0)
+The context diagram shows the {{SYSTEM_TITLE}} as a single process with external entities (Administrator, User) interacting through data flows (login credentials, student data, reports).
+
+5.2 Data Flow Diagram (Level 1)
+Main processes:
+• Process 1: User Authentication
+• Process 2: Manage Student Records
+• Process 3: Search & Retrieve Data
+• Process 4: Generate Reports
+
+Data Stores:
+• D1: User Database
+• D2: Student Database
+
+5.3 Entity-Relationship Diagram
+Main Entities:
+• User (UserID, Username, Password, Role)
+• Student (StudentID, FirstName, LastName, Email, Phone, Course, EnrollmentDate)
+
+Relationships:
+• User manages Student (1:M)
+
+═══════════════════════════════════════════════════════════════
+
+CHAPTER 6: TESTING AND EVALUATION
+
+{{TEST_CASES}}
+
+Testing Methodology:
+All test cases were executed using manual testing approach. Each functionality was tested with valid and invalid inputs to ensure proper validation and error handling.
+
+═══════════════════════════════════════════════════════════════
+
+CHAPTER 7: CONCLUSION AND FUTURE IMPROVEMENTS
+
+7.1 Benefits
+• Improved efficiency in managing student records
+• Reduced manual errors and data redundancy
+• Quick access to student information
+• Enhanced data security through authentication
+• Better organization and data management
+
+7.2 Future Improvements
+• Implement advanced search with multiple filters
+• Add export functionality (Excel, PDF)
+• Integrate email notifications for important updates
+• Develop mobile application for remote access
+• Add attendance tracking module
+• Implement role-based access control with multiple user levels
+• Add data backup and recovery features
+• Integrate with other institutional systems
+
+═══════════════════════════════════════════════════════════════
+
+END OF DOCUMENT
